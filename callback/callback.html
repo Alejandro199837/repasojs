@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <title>Calcular Compra IVA</title>
+    <style>
+    /* Estilos modernos para el formulario */
+    body {
+        font-family: 'Roboto', sans-serif;
+        background-color: #f9f9f9;
+        margin: 0;
+        padding: 30px;
+        color: #333;
+    }
+
+    section {
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        padding: 30px;
+        margin-bottom: 30px;
+        transition: transform 0.3s;
+    }
+
+    section:hover {
+        transform: translateY(-2px);
+    }
+
+    input {
+        border: 2px solid #ced4da;
+        padding: 12px;
+        width: calc(100% - 24px);
+        margin: 10px 0;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    input:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+        outline: none;
+    }
+
+    button {
+        background-color: #28a745;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+        background-color: #218838;
+        transform: translateY(-2px);
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        background-color: #007bff;
+        color: white;
+        position: relative;
+        bottom: 0;
+        width: 100%;
+        font-size: 0.9em;
+        border-radius: 0 0 12px 12px;
+    }
+</style>
+
+</head>
+<body>
+
+    <section>
+        <h2>¿Qué es un Callback?</h2>
+        <p>Un callback es una función que se pasa como argumento a otra función y se ejecuta después de que se completa esa función.</p>
+    </section>
+
+    <section>
+        <h2>Calcular Compra IVA:</h2>
+        <form action="">
+            <label for="">Producto:</label>
+            <input type="text" id="producto">
+
+            <label for="">Precio:</label>
+            <input type="number" id="precio">
+
+            <label for="">Cantidad:</label>
+            <input type="number" id="cantidad">
+
+            <label for="">IVA:</label>
+            <input type="text" readonly id="iva">
+
+            <label for="">Total:</label>
+            <input type="text" readonly id="total">
+
+            <button type="button" id="calcular">Calcular</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Calcular Edad</h2>
+        <form action="">
+            <label for="">Año Nacimiento:</label>
+            <input type="number" id="ano">
+            <button type="button" id="edad">Calcular Edad</button>
+            <p>Edad: <span id="resultado-edad"></span></p>
+        </form>
+    </section>
+
+    <footer>
+<p>&copy;Alejandro palacios palacios</p>    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

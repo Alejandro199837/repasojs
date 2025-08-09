@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Funciones en JS</title>
+   <style>
+    body {
+        font-family: 'Roboto', sans-serif;
+        background-color: #e9ecef;
+        margin: 0;
+        padding: 20px;
+        color: #343a40;
+    }
+    section {
+        background-color: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        padding: 30px;
+        margin-bottom: 20px;
+        transition: transform 0.2s;
+    }
+    section:hover {
+        transform: translateY(-2px);
+    }
+    input {
+        border: 2px solid #ced4da;
+        padding: 12px;
+        width: calc(100% - 24px);
+        margin: 10px 0;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+    }
+    input:focus {
+        border-color: #007bff;
+        outline: none;
+    }
+    button {
+        background-color: #28a745;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+    button:hover {
+        background-color: #218838;
+        transform: translateY(-2px);
+    }
+    footer {
+        text-align: center;
+        padding: 15px;
+        background-color: #007bff;
+        color: white;
+        position: relative;
+        bottom: 0;
+        width: 100%;
+        border-radius: 0 0 12px 12px;
+    }
+</style>
+
+</head>
+<body>
+
+    <section>
+        <h2>¿Qué son las Funciones en JavaScript?</h2>
+        <p>Las funciones son bloques de código que realizan una tarea específica y se pueden reutilizar en diferentes partes del código.</p>
+    </section>
+
+    <section>
+        <h3>Mostrar Texto Ingresado</h3>
+        <form action="">
+            <input type="text" id="miInput" placeholder="Escribe algo aquí..." required>
+            <button type="button" onclick="saludar()" id="boton">Mostrar Resultado</button>
+            <p id="Resultado"></p>
+        </form>
+    </section>
+
+    <section>
+        <h3>Calculadora</h3>
+        <form action="">
+            <input type="text" id="num1" placeholder="Ingrese un número">
+            <input type="text" id="num2" placeholder="Ingrese otro número">
+            <select name="" id="operacion">
+                <option value="sumar">Sumar</option>
+                <option value="restar">Restar</option>
+                <option value="multiplicar">Multiplicar</option>
+                <option value="dividir">Dividir</option>
+            </select>
+            <button onclick="calcular()" type="button">Calcular</button>
+            <p id="resultadoCalculadora"></p>
+        </form>
+    </section>
+
+    <footer>
+<p>&copy;Alejandro palacios palacios</p>    </footer>
+
+    <script src="funciones.js"></script>
+</body>
+</html>
